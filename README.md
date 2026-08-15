@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Header Banner -->
-  <img src="./download%20-%202026-08-14T205825.533.jpg" alt="Header Banner" width="100%" />
+  <img src="YOUR_BANNER_URL_HERE" alt="Bow Lace Banner" width="100%" />
 
   <br><br>
 
@@ -22,10 +22,10 @@
   </p>
 
   <!-- Strawberry Lace Border -->
-  <img src="./download%20-%202026-08-14T205053.556.jpg" alt="Strawberry Lace Border" width="100%" />
+  <img src="YOUR_BORDER_URL_HERE" alt="Strawberry Lace Border" width="100%" />
 
   <!-- Decorative Separator Line 2 -->
-  <p><code>— — — — — — — — — — — — — — — °. Ω ˚!!</code></p>
+  <p><code>— — — — — — — — — — — — — — — °. Ω ˚!!</code></p>
 
   <br>
 
@@ -56,12 +56,12 @@
   <br><br>
 
   <!-- Floating Side Stickers -->
-  <img src="./download%20-%202026-08-15T142952.391.jpg" align="left" width="280" />
-  <img src="./download%20-%202026-08-14T211433.226.jpg" align="right" width="280" />
+  <img src="YOUR_LEFT_STICKER_URL_HERE" align="left" width="200" />
+  <img src="YOUR_RIGHT_STICKER_URL_HERE" align="right" width="200" />
 
   <br clear="both"><br>
 
   <!-- Bottom Graphic -->
-  <img src="./download%20-%202026-08-14T210557.182.jpg" alt="Footer Graphic" width="100%" />
+  <img src="YOUR_BOTTOM_GRAPHIC_URL_HERE" alt="Sayori Crafting Graphic" width="300" />
 
 </div>
