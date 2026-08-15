@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Header Banner -->
-  <img src="./download%20-%202026-08-14T205825.png" alt="Header Banner" width="100%" />
+  <img src="./download%20-%202026-08-14T205825.533.jpg" alt="Header Banner" width="100%" />
 
   <br><br>
 
@@ -21,8 +21,8 @@
     <sub>.</sub><b>i'm out of <font color="#ff8da1">time</font></b><sup>.˚♡</sup>
   </p>
 
-  <!-- Divider Banner -->
-  <img src="./download%20-%202026-08-14T205053.png" alt="Lace Border" width="100%" />
+  <!-- Strawberry Lace Border -->
+  <img src="./download%20-%202026-08-14T205053.556.jpg" alt="Strawberry Lace Border" width="100%" />
 
   <!-- Decorative Separator Line 2 -->
   <p><code>— — — — — — — — — — — — — — — °. Ω ˚!!</code></p>
@@ -56,12 +56,12 @@
   <br><br>
 
   <!-- Floating Side Stickers -->
-  <img src="./download%20-%202026-08-15T142952.png" align="left" width="280" />
-  <img src="./download%20-%202026-08-14T211433.png" align="right" width="280" />
+  <img src="./download%20-%202026-08-15T142952.391.jpg" align="left" width="280" />
+  <img src="./download%20-%202026-08-14T211433.226.jpg" align="right" width="280" />
 
   <br clear="both"><br>
 
   <!-- Bottom Graphic -->
-  <img src="./download%20-%202026-08-14T210557.png" alt="Footer Graphic" width="100%" />
+  <img src="./download%20-%202026-08-14T210557.182.jpg" alt="Footer Graphic" width="100%" />
 
 </div>
